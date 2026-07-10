@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Freshify — Real Fruit, Real Loud</title>
+  <meta name="description" content="Freshify smoothie bowls — four flavors, nothing artificial. A brand site where the whole page changes flavor.">
+  <meta property="og:title" content="Freshify — Real Fruit, Real Loud">
+  <meta property="og:description" content="Four flavors. Zero added sugar. The whole page changes when you switch.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#4b2160">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%234b2160'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%238e5bb0'/%3E%3Ccircle cx='13' cy='14' r='3' fill='%23241026'/%3E%3Ccircle cx='19' cy='17' r='2.6' fill='%23241026'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body data-flavor="blackberry">
+
+  <header class="site-head">
+    <a class="wordmark" href="#top" aria-label="Freshify home">
+      <svg viewBox="0 0 150 34" role="img" aria-label="Freshify">
+        <text x="0" y="26" class="wordmark-text">freshify</text>
+        <path d="M118 8 q7 -8 14 -2 q-2 9 -12 8 q-2 -3 -2 -6z" fill="var(--leaf, #7fbf6a)"/>
+      </svg>
+    </a>
+    <nav class="pill-nav" aria-label="Primary">
+      <a href="#top" class="active">Flavors</a>
+      <a href="#ingredients">Ingredients</a>
+      <a href="#builder">Build a bowl</a>
+      <a href="#findus">Find us</a>
+    </nav>
+    <button class="cart" type="button" aria-label="Your box (demo)">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 7h12l-1.5 12h-9L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+      <span class="cart-count" id="cart-count">0</span>
+    </button>
+  </header>
+
+  <main id="top">
+
+    <!-- ================= FLAVOR CAROUSEL ================= -->
+    <section class="hero" aria-roledescription="carousel" aria-label="Flavor carousel">
+      <h1 class="flavor-word" id="flavor-word" aria-live="polite">BLACKBERRY</h1>
+
+      <div class="bowl-stage">
+        <!-- BLACKBERRY -->
+        <svg class="bowl" data-bowl="blackberry" viewBox="0 0 420 420" role="img" aria-label="Blackberry smoothie bowl">
+          <ellipse cx="210" cy="382" rx="150" ry="22" fill="rgba(0,0,0,0.28)"/>
+          <circle cx="210" cy="210" r="170" fill="#241026"/>
+          <circle cx="210" cy="210" r="146" fill="#8e5bb0"/>
+          <path d="M74 210 a136 136 0 0 1 272 0 a136 136 0 0 1 -272 0" fill="#9d6cc0" opacity="0.55"/>
+          <path d="M100 160 q60 -30 120 0 t120 30" stroke="#b98cd6" stroke-width="10" fill="none" opacity="0.5" stroke-linecap="round"/>
+          <path d="M96 250 q70 34 150 6" stroke="#7a4a9c" stroke-width="12" fill="none" opacity="0.55" stroke-linecap="round"/>
+          <!-- blackberries: drupelet clusters -->
+          <g id="bb">
+            <g transform="translate(160,150)">
+              <circle r="7" fill="#221022"/><circle cx="10" cy="2" r="7" fill="#2d1530"/><circle cx="4" cy="11" r="7" fill="#1a0c1c"/>
+              <circle cx="-7" cy="7" r="6.4" fill="#2d1530"/><circle cx="2" cy="-9" r="6" fill="#31173a"/>
+              <circle cx="-2" cy="2" r="2" fill="#4b2160" opacity="0.7"/>
+            </g>
+            <g transform="translate(250,130) scale(1.1)">
+              <circle r="7" fill="#2d1530"/><circle cx="10" cy="2" r="7" fill="#221022"/><circle cx="4" cy="11" r="7" fill="#31173a"/>
+              <circle cx="-7" cy="7" r="6.4" fill="#1a0c1c"/><circle cx="2" cy="-9" r="6" fill="#2d1530"/>
+            </g>
+            <g transform="translate(285,205) scale(0.95)">
+              <circle r="7" fill="#221022"/><circle cx="10" cy="2" r="7" fill="#31173a"/><circle cx="4" cy="11" r="7" fill="#2d1530"/>
+              <circle cx="-7" cy="7" r="6.4" fill="#221022"/><circle cx="2" cy="-9" r="6" fill="#1a0c1c"/>
+            </g>
+            <g transform="translate(150,240)">
+              <circle r="7" fill="#31173a"/><circle cx="10" cy="2" r="7" fill="#221022"/><circle cx="4" cy="11" r="7" fill="#2d1530"/>
+              <circle cx="-7" cy="7" r="6.4" fill="#1a0c1c"/>
+            </g>
+          </g>
+          <!-- coconut shavings -->
+          <g fill="#f7ecd9" opacity="0.95">
+            <path d="M210 180 q14 -4 24 6 q-12 8 -24 -6z"/>
+            <path d="M235 260 q16 -2 22 10 q-14 6 -22 -10z"/>
+            <path d="M120 200 q12 -8 24 -2 q-8 10 -24 2z"/>
+            <path d="M190 290 q10 -8 22 -4 q-6 10 -22 4z"/>
+          </g>
+          <!-- seeds -->
+          <g fill="#3d2b1f"><circle cx="230" cy="160" r="2.2"/><circle cx="180" cy="205" r="2.2"/><circle cx="255" cy="235" r="2.2"/><circle cx="205" cy="250" r="2"/><circle cx="165" cy="185" r="1.8"/></g>
+        </svg>
+
+        <!-- STRAWBERRY -->
+        <svg class="bowl" data-bowl="strawberry" viewBox="0 0 420 420" role="img" aria-label="Strawberry smoothie bowl" hidden>
+          <ellipse cx="210" cy="382" rx="150" ry="22" fill="rgba(0,0,0,0.28)"/>
+          <circle cx="210" cy="210" r="170" fill="#4d0d1e"/>
+          <circle cx="210" cy="210" r="146" fill="#e56b8b"/>
+          <path d="M100 160 q60 -30 120 0 t120 30" stroke="#f2a0b6" stroke-width="10" fill="none" opacity="0.4" stroke-linecap="round"/>
+          <path d="M96 250 q70 34 150 6" stroke="#c94a6d" stroke-width="12" fill="none" opacity="0.5" stroke-linecap="round"/>
+          <!-- strawberry halves -->
+          <g id="strawberries">
+            <g transform="translate(165,155)">
+              <path d="M0 -14 C12 -14 16 -2 12 8 C8 16 2 20 0 20 C-2 20 -8 16 -12 8 C-16 -2 -12 -14 0 -14z" fill="#d63c60"/>
+              <path d="M0 -10 C8 -10 11 -2 8 6 C5 12 1 15 0 15 C-1 15 -5 12 -8 6 C-11 -2 -8 -10 0 -10z" fill="#f4d7dd"/>
+              <g fill="#d63c60"><circle cx="0" cy="-4" r="1.1"/><circle cx="4" cy="2" r="1.1"/><circle cx="-4" cy="2" r="1.1"/><circle cx="0" cy="8" r="1.1"/></g>
+            </g>
+            <g transform="translate(255,140) rotate(24)">
+              <path d="M0 -14 C12 -14 16 -2 12 8 C8 16 2 20 0 20 C-2 20 -8 16 -12 8 C-16 -2 -12 -14 0 -14z" fill="#c92e52"/>
+              <path d="M0 -10 C8 -10 11 -2 8 6 C5 12 1 15 0 15 C-1 15 -5 12 -8 6 C-11 -2 -8 -10 0 -10z" fill="#f4d7dd"/>
+            </g>
+            <g transform="translate(280,220) rotate(-18)">
+              <path d="M0 -14 C12 -14 16 -2 12 8 C8 16 2 20 0 20 C-2 20 -8 16 -12 8 C-16 -2 -12 -14 0 -14z" fill="#d63c60"/>
+              <path d="M0 -10 C8 -10 11 -2 8 6 C5 12 1 15 0 15 C-1 15 -5 12 -8 6 C-11 -2 -8 -10 0 -10z" fill="#f7e2e6"/>
+            </g>
+            <g transform="translate(150,245) rotate(12)">
+              <path d="M0 -14 C12 -14 16 -2 12 8 C8 16 2 20 0 20 C-2 20 -8 16 -12 8 C-16 -2 -12 -14 0 -14z" fill="#c92e52"/>
+              <path d="M0 -10 C8 -10 11 -2 8 6 C5 12 1 15 0 15 C-1 15 -5 12 -8 6 C-11 -2 -8 -10 0 -10z" fill="#f4d7dd"/>
+            </g>
+          </g>
+          <!-- banana coins -->
+          <g>
+            <g transform="translate(215,190)"><circle r="13" fill="#f5e6b8"/><circle r="9" fill="#efd998"/><circle r="2.4" fill="#d9c27e"/></g>
+            <g transform="translate(240,270)"><circle r="12" fill="#f5e6b8"/><circle r="8.4" fill="#efd998"/><circle r="2.2" fill="#d9c27e"/></g>
+            <g transform="translate(130,195)"><circle r="11" fill="#f5e6b8"/><circle r="7.6" fill="#efd998"/><circle r="2" fill="#d9c27e"/></g>
+          </g>
+          <g fill="#3d2b1f"><circle cx="195" cy="235" r="2"/><circle cx="235" cy="155" r="2"/><circle cx="170" cy="200" r="1.8"/></g>
+        </svg>
+
+        <!-- MANGO -->
+        <svg class="bowl" data-bowl="mango" viewBox="0 0 420 420" role="img" aria-label="Mango smoothie bowl" hidden>
+          <ellipse cx="210" cy="382" rx="150" ry="22" fill="rgba(0,0,0,0.28)"/>
+          <circle cx="210" cy="210" r="170" fill="#5c3305"/>
+          <circle cx="210" cy="210" r="146" fill="#f4b23e"/>
+          <path d="M100 160 q60 -30 120 0 t120 30" stroke="#f8cd7a" stroke-width="10" fill="none" opacity="0.55" stroke-linecap="round"/>
+          <path d="M96 250 q70 34 150 6" stroke="#d99427" stroke-width="12" fill="none" opacity="0.5" stroke-linecap="round"/>
+          <!-- mango cubes -->
+          <g id="mango-cubes">
+            <g transform="translate(160,150) rotate(8)"><rect x="-12" y="-12" width="24" height="24" rx="4" fill="#ffb944"/><rect x="-12" y="-12" width="24" height="10" rx="4" fill="#ffcf6e" opacity="0.8"/></g>
+            <g transform="translate(250,135) rotate(-14)"><rect x="-13" y="-13" width="26" height="26" rx="4" fill="#ff9d1f"/><rect x="-13" y="-13" width="26" height="11" rx="4" fill="#ffc25c" opacity="0.8"/></g>
+            <g transform="translate(282,215) rotate(20)"><rect x="-11" y="-11" width="22" height="22" rx="4" fill="#ffb944"/><rect x="-11" y="-11" width="22" height="9" rx="4" fill="#ffd57e" opacity="0.8"/></g>
+            <g transform="translate(150,245) rotate(-6)"><rect x="-12" y="-12" width="24" height="24" rx="4" fill="#ff9d1f"/><rect x="-12" y="-12" width="24" height="10" rx="4" fill="#ffc25c" opacity="0.8"/></g>
+            <g transform="translate(215,285) rotate(14)"><rect x="-10" y="-10" width="20" height="20" rx="4" fill="#ffb944"/><rect x="-10" y="-10" width="20" height="8" rx="4" fill="#ffcf6e" opacity="0.8"/></g>
+          </g>
+          <!-- chia -->
+          <g fill="#241d16"><circle cx="205" cy="170" r="2"/><circle cx="222" cy="182" r="2"/><circle cx="196" cy="196" r="2"/><circle cx="238" cy="205" r="2"/><circle cx="210" cy="225" r="2"/><circle cx="185" cy="215" r="1.8"/><circle cx="228" cy="240" r="1.8"/></g>
+          <!-- mint -->
+          <g fill="#4e8f4a">
+            <path d="M120 190 q6 -14 20 -12 q0 14 -14 16 q-4 -1 -6 -4z"/>
+            <path d="M262 262 q4 -12 17 -11 q1 12 -12 14 q-3 -1 -5 -3z"/>
+          </g>
+        </svg>
+
+        <!-- MATCHA -->
+        <svg class="bowl" data-bowl="matcha" viewBox="0 0 420 420" role="img" aria-label="Matcha kiwi smoothie bowl" hidden>
+          <ellipse cx="210" cy="382" rx="150" ry="22" fill="rgba(0,0,0,0.28)"/>
+          <circle cx="210" cy="210" r="170" fill="#173525"/>
+          <circle cx="210" cy="210" r="146" fill="#7fae74"/>
+          <path d="M100 160 q60 -30 120 0 t120 30" stroke="#a3c79a" stroke-width="10" fill="none" opacity="0.5" stroke-linecap="round"/>
+          <path d="M96 250 q70 34 150 6" stroke="#5c8a54" stroke-width="12" fill="none" opacity="0.55" stroke-linecap="round"/>
+          <!-- kiwi rounds -->
+          <g id="kiwis">
+            <g transform="translate(165,155)">
+              <circle r="20" fill="#5b7a2e"/><circle r="17" fill="#8db84a"/><circle r="6" fill="#e9f0d4"/>
+              <g stroke="#2f4416" stroke-width="1.4"><path d="M0 -8 L0 -14M6 -5 L10 -10M8 2 L14 4M4 8 L7 13M-4 8 L-7 13M-8 2 L-14 4M-6 -5 L-10 -10"/></g>
+            </g>
+            <g transform="translate(258,140) scale(0.9)">
+              <circle r="20" fill="#5b7a2e"/><circle r="17" fill="#84ae44"/><circle r="6" fill="#e9f0d4"/>
+              <g stroke="#2f4416" stroke-width="1.4"><path d="M0 -8 L0 -14M6 -5 L10 -10M8 2 L14 4M-8 2 L-14 4M-6 -5 L-10 -10"/></g>
+            </g>
+            <g transform="translate(275,225) scale(0.8)">
+              <circle r="20" fill="#5b7a2e"/><circle r="17" fill="#8db84a"/><circle r="6" fill="#e9f0d4"/>
+              <g stroke="#2f4416" stroke-width="1.4"><path d="M0 -8 L0 -14M8 2 L14 4M-8 2 L-14 4"/></g>
+            </g>
+          </g>
+          <!-- matcha dust -->
+          <g fill="#2f5233" opacity="0.7">
+            <circle cx="200" cy="195" r="2"/><circle cx="215" cy="205" r="1.6"/><circle cx="190" cy="215" r="1.8"/><circle cx="225" cy="225" r="1.6"/><circle cx="205" cy="240" r="2"/><circle cx="160" cy="230" r="1.5"/>
+          </g>
+          <!-- almond slivers -->
+          <g fill="#e8cfa0">
+            <path d="M150 210 q8 -10 16 -6 q-4 10 -16 6z"/>
+            <path d="M235 265 q8 -9 15 -5 q-4 9 -15 5z"/>
+            <path d="M210 160 q7 -9 15 -6 q-3 10 -15 6z"/>
+          </g>
+        </svg>
+      </div>
+
+      <!-- floating garnishes (parallax) -->
+      <div class="garnish" aria-hidden="true">
+        <span class="g g1" data-depth="0.03"></span>
+        <span class="g g2" data-depth="0.06"></span>
+        <span class="g g3" data-depth="0.045"></span>
+        <span class="g g4" data-depth="0.08"></span>
+      </div>
+
+      <div class="hero-ui">
+        <div class="counter"><span id="slide-now">01</span><i>/</i><span>04</span></div>
+        <div class="arrows">
+          <button class="arrow" id="prev" type="button" aria-label="Previous flavor">←</button>
+          <button class="arrow" id="next" type="button" aria-label="Next flavor">→</button>
+        </div>
+      </div>
+      <p class="hero-hint">scroll for the good stuff · arrows or swipe to switch</p>
+    </section>
+
+    <!-- ================= INGREDIENTS ================= -->
+    <section class="ingredients" id="ingredients">
+      <h2>Real fruit. <em>Nothing else.</em></h2>
+      <p class="sub" id="ing-line">Wild blackberries, coconut cream, toasted seeds. That's the list.</p>
+
+      <ul class="chips" id="chips"></ul>
+
+      <div class="stats">
+        <div class="stat"><strong data-count id="stat-kcal">0</strong><span>kcal per bowl</span></div>
+        <div class="stat"><strong data-count id="stat-fruit">0</strong><span>grams of real fruit</span></div>
+        <div class="stat"><strong id="stat-sugar">0g</strong><span>added sugar — ever</span></div>
+      </div>
+    </section>
+
+    <!-- ================= BUILDER ================= -->
+    <section class="builder" id="builder">
+      <h2>Build a bowl<em>.</em></h2>
+      <p class="sub">Pick a base, stack two toppings. We'll do the blending.</p>
+
+      <div class="builder-grid">
+        <div class="build-controls">
+          <h3>Base</h3>
+          <div class="opt-row" id="bases" role="radiogroup" aria-label="Choose a base"></div>
+          <h3>Toppings <span class="max-note">(pick 2)</span></h3>
+          <div class="opt-row" id="toppings" aria-label="Choose up to two toppings"></div>
+          <div class="price-row">
+            <span class="price" id="price">$8.50</span>
+            <button class="add-btn" id="add-to-box" type="button">ADD TO BOX</button>
+          </div>
+        </div>
+
+        <div class="build-preview">
+          <svg viewBox="0 0 300 300" role="img" aria-label="Your custom bowl preview">
+            <ellipse cx="150" cy="272" rx="105" ry="15" fill="rgba(0,0,0,0.25)"/>
+            <circle cx="150" cy="150" r="120" fill="rgba(0,0,0,0.35)"/>
+            <circle cx="150" cy="150" r="102" id="preview-base" fill="#8e5bb0"/>
+            <g id="preview-toppings"></g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FIND US ================= -->
+    <section class="findus" id="findus">
+      <h2>Find us<em>.</em></h2>
+      <div class="cities">
+        <div class="city"><h3>Karachi</h3><p>Dolmen Mall, Clifton — Counter 12</p></div>
+        <div class="city"><h3>Dubai</h3><p>Alserkal Avenue, Warehouse 51</p></div>
+        <div class="city"><h3>London</h3><p>Boxpark Shoreditch, Unit 9</p></div>
+      </div>
+
+      <form class="newsletter" id="newsletter" novalidate>
+        <label for="email">New flavors drop monthly. Be first.</label>
+        <div class="field-row">
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          <button type="submit">SUBSCRIBE</button>
+        </div>
+        <p class="form-msg" id="form-msg" role="status"></p>
+      </form>
+
+      <footer class="site-foot">
+        <span>© 2026 Freshify · <a href="mailto:971jawadahmed@gmail.com">971jawadahmed@gmail.com</a></span>
+        <span class="socials">
+          <a href="https://github.com/971jawad" target="_blank" rel="noopener">GitHub</a> /
+          <a href="#top">Instagram</a> /
+          <a href="#top">TikTok</a>
+        </span>
+        <span>Built by Jawad Ahmed</span>
+      </footer>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
